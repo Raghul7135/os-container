@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Podman Container Orchestration Dashboard
 
 A modern, full-featured web-based dashboard for managing Podman containers, images, and networks. Built as a Linux capstone project demonstrating container orchestration and system administration skills.
@@ -353,3 +354,6 @@ For issues and questions:
 **Note**: This dashboard requires Podman to be installed and running on your system. It communicates with Podman through CLI commands, so ensure proper permissions are configured.
 
 **Happy Container Orchestration! 🐳**
+=======
+# os-container
+>>>>>>> 27ed4e9f9bc81ba1504325060105e863d6944746
